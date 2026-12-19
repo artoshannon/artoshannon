@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arto Shannon | Mechanical Engineering Portfolio</title>
+<meta name="claude:search" content="A one-page engineering portfolio for a mechanical engineering student. Visitors scroll through three projects: a Baja SAE dual-circuit brake system, a Baja SAE steel tube frame with ergonomics, and a Torsen front differential, each with CAD images, data tables and results. Laid out like a one-column engineering resume: plain Arial text, black on white, with ruled section headings.">
+<meta name="description" content="Engineering portfolio of Arto Shannon, mechanical engineering student at George Washington University: Baja SAE brakes, Baja SAE chassis and a Torsen front differential.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<main class="page">
+
+<header class="head">
+  <h1>Arto Shannon</h1>
+  <p class="contact"><a href="mailto:arto.shannon@gwu.edu">arto.shannon@gwu.edu</a> | <a href="assets/Arto_Shannon_Resume.pdf">Resume (PDF)</a> | Pittsburgh, PA</p>
+  <nav class="contact" aria-label="Sections"><a href="#brakes">Brakes</a> | <a href="#chassis">Chassis</a> | <a href="#torsen">Differential</a> | <a href="#skills">Skills</a></nav>
+</header>
+
+<section class="sec">
+  <h2>Summary</h2>
+  <p>Junior in Mechanical Engineering (Minor in Electrical Engineering) at George Washington University. Brakes Lead and former Chassis and Ergonomics Lead on GW Baja SAE, and a Certified SolidWorks Associate (CSWA). Looking for a Summer 2027 internship.</p>
+</section>
+
+<section class="sec">
+  <h2>Education</h2>
+  <div class="line"><span><b>B.S. Mechanical Engineering</b>, Minor in Electrical Engineering</span><span>Expected May 2028</span></div>
+  <div class="line"><span>George Washington University, School of Engineering and Applied Science</span><span>Washington, DC</span></div>
+  <ul><li>GPA: 3.66 / 4.00</li></ul>
+</section>
+
+<h2 class="sec-title">Projects</h2>
+
+<!-- ============ BRAKES ============ -->
+<section id="brakes" class="project">
+  <div class="wrap">
+    <div class="line entry"><span><b>Dual-Circuit Hydraulic Brake System</b> | GW Baja SAE</span><span>Washington, DC | May 2026 – Present</span></div>
+    <p class="role"><i>Brakes Lead.</i> Lead a 10-person subteam, track tasks in Notion, and coordinate with the suspension and steering subteams.</p>
+
+    <div class="two">
+      <div>
+        <h3>Goals</h3>
+        <ul>
+          <li>Lock all four wheels with 80 lbf (356 N) of pedal force or less.</li>
+          <li>Make the front wheels lock first so the car stays straight and stable.</li>
+          <li>Keep the outboard front brakes and single inboard rear brake, and redesign the brake pedal so the bias bar adjusts correctly.</li>
+        </ul>
+        <h3>The rules</h3>
+        <p>The 2027 Baja SAE rules (B.7.1) require hydraulic brakes on every wheel, worked by a single foot pedal, that can lock all four wheels both standing still and at speed. The system needs at least two independent hydraulic circuits so the car can still stop if one fails (B.7.1.2), and the pedal has to withstand 2,000 N (450 lbf) (B.7.1.1).</p>
+        <h3>What I did</h3>
+        <ul>
+          <li>Sized the system in a brake calculation workbook: static and dynamic axle loads, required wheel torque, master cylinder pressure, caliper clamp force and rotor size.</li>
+          <li>Picked a 5.5 : 1 pedal ratio with a balance bar splitting force 70 / 30 front to rear into two 5/8 in master cylinders, driving Wilwood GP200 calipers on two 6.5 in front rotors and a single 8 in inboard rear rotor.</li>
+          <li>Designed the brake and gas pedals in SolidWorks and made them by CNC machining to ±0.01 in (±0.25 mm).</li>
+          <li>Prepared the calculations, CAD and documentation for design review, then ran two static and dynamic brake checks. The system passed inspection.</li>
+        </ul>
+      </div>
+      <figure class="panel">
+        <svg viewBox="0 0 520 300" role="img" aria-label="Block diagram: brake pedal to balance bar, which feeds a front master cylinder driving the left and right front calipers, and a rear master cylinder driving one rear caliper.">
+          <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#111" stroke="#111" stroke-width="1.5">
+            <rect x="10" y="125" width="100" height="50" fill="#fff"/>
+            <rect x="150" y="125" width="100" height="50" fill="#fff"/>
+            <rect x="290" y="40" width="100" height="50" fill="#fff"/>
+            <rect x="290" y="210" width="100" height="50" fill="#fff"/>
+            <rect x="430" y="10" width="80" height="40" fill="#fff"/>
+            <rect x="430" y="80" width="80" height="40" fill="#fff"/>
+            <rect x="430" y="215" width="80" height="40" fill="#fff"/>
+            <line x1="110" y1="150" x2="150" y2="150"/>
+            <polyline points="250,150 270,150 270,65 290,65" fill="none"/>
+            <polyline points="250,150 270,150 270,235 290,235" fill="none"/>
+            <polyline points="390,65 410,65 410,30 430,30" fill="none"/>
+            <polyline points="410,65 410,100 430,100" fill="none"/>
+            <line x1="390" y1="235" x2="430" y2="235"/>
+            <g stroke="none" text-anchor="middle">
+              <text x="60" y="147">Brake pedal</text><text x="60" y="164" font-size="11">5.5 : 1</text>
+              <text x="200" y="147">Balance bar</text><text x="200" y="164" font-size="11">70 F / 30 R</text>
+              <text x="340" y="62">Front MC</text><text x="340" y="79" font-size="11">5/8 in</text>
+              <text x="340" y="232">Rear MC</text><text x="340" y="249" font-size="11">5/8 in</text>
+              <text x="470" y="35">Front L</text><text x="470" y="105">Front R</text><text x="470" y="240">Rear</text>
+            </g>
+          </g>
+        </svg>
+        <figcaption>Fig. 1 Block diagram of the two independent circuits, from my brake calculations. Wilwood GP200 calipers.</figcaption>
+      </figure>
+    </div>
+
+    <h3>Key numbers (from my brake calculation workbook)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Quantity</th><th>Value</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Vehicle weight</td><td>565 lb (2,514 N)</td><td>with driver</td></tr>
+          <tr><td>Design pedal force</td><td>500 N (≈ 112 lbf)</td><td>force at balance bar = 500 N × 5.5 = 2,750 N</td></tr>
+          <tr><td>Pad friction force, front / rear</td><td>4,620 N (≈ 1,040 lbf) / 1,980 N (≈ 445 lbf)</td><td>µ<sub>pad</sub> ≈ 0.3 assumed</td></tr>
+          <tr><td>Available ÷ required torque, front / rear</td><td>1.48 / 1.41</td><td>≥ 1 means the axle locks at the design pedal force</td></tr>
+          <tr><td>Pedal force to lock all four wheels</td><td>356 N (≈ 80 lbf)</td><td>well under the 2,000 N (450 lbf) pedal strength requirement</td></tr>
+          <tr><td>Front torque bias, achieved / ideal</td><td>79% / 78%</td><td>front locks first, which keeps the car stable</td></tr>
+          <tr><td>Minimum rotor diameter, front / rear</td><td>4.58 in / 5.86 in</td><td>actual rotors: 6.5 in front (×2), 8 in rear (×1)</td></tr>
+          <tr><td>Minimum stopping distance</td><td>11.5 m (37.6 ft) from 30 mph; 5.1 m (16.7 ft) from 20 mph</td><td>at tire µ = 0.8</td></tr>
+          <tr><td>Bias bar split for simultaneous lock</td><td>68.9% F / 31.1% R</td><td>current setting 70 / 30</td></tr>
+          <tr><td>Pedal manufacturing tolerance</td><td>±0.01 in (±0.25 mm)</td><td>CNC machining</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="two" style="margin-top:36px">
+      <div>
+        <h3>Testing and what it taught us</h3>
+        <ul>
+          <li>Brake check on grass and pavement at 20 mph, where all four wheels must lock. After each test, the inboard rear brake tabs are inspected for bending or cracking.</li>
+          <li>On last season's car, all four wheels locked, but at a 50 / 50 bias setting the car rotated, as the calculations predicted. That's why this year's setup targets 70 / 30, where the fronts lock first (78.8% front torque vs. 77.9% ideal).</li>
+        </ul>
+      </div>
+      <figure class="panel">
+        <img src="assets/img/brakes-front-cad.jpg" alt="SolidWorks models of a brake caliper, a machined brake pedal and a drilled brake rotor">
+        <figcaption>Fig. 2 Front brake CAD from our 2026–27 design review: caliper, pedal and rotor.</figcaption>
+      </figure>
+    </div>
+    <p class="result"><strong>Result:</strong> The system locked all four wheels at rest and at speed in two static and dynamic brake checks and passed inspection.</p>
+  </div>
+</section>
+
+<!-- ============ CHASSIS ============ -->
+<section id="chassis" class="project">
+  <div class="wrap">
+    <div class="line entry"><span><b>Steel Tube Frame and Driver Ergonomics</b> | GW Baja SAE</span><span>Washington, DC | Aug 2025 – May 2026</span></div>
+    <p class="role"><i>Chassis and Ergonomics Lead.</i> Led a 10-person subteam through the frame’s design and fabrication, and tracked tasks in Notion.</p>
+
+    <div class="two">
+      <div>
+        <h3>Goals</h3>
+        <ul>
+          <li>Shrink the rear of the frame and lower the engine by more than 2 in.</li>
+          <li>Fit drivers from a 5th percentile female to a 95th percentile male (62 in to 72 in tall).</li>
+          <li>Fit a lighter, more ergonomic seat and add foot room.</li>
+          <li>Cut weight with a rear bracing layout compared with earlier frames, in a SolidWorks file that's easy to modify.</li>
+        </ul>
+        <h3>What I did</h3>
+        <ul>
+          <li>Built the frame in SolidWorks using weldments, from one master model, so every rule and packaging change updated the whole frame. Primary tubes are 1.250 × 0.065 in and secondary tubes are 1.000 × 0.035 in.</li>
+          <li>Compared the layout with the 2024–25 car, lengthened the seating compartment, and modeled the competition tech inspection templates in SolidWorks to check clearances.</li>
+          <li>Used driver torso and leg measurements and a driver CAD model to level the steering wheel with the shortest driver's shoulder, and calculated seat height to clear the 4WD differential and front drive shafts under the seat.</li>
+          <li>Added a U-joint to the steering column for a more natural hand position, and moved the pedals to the front of the pedal box for more leg flexion, with a guard for the differential.</li>
+          <li>Designed for manufacturing: every bend matches the bender's die radius (5.96 in primary, 5.88 in secondary), with at least 4 in of straight tube between bends, at least 4 in from the deepest end notch to the first bend, and no joints under 30° so every node can be welded.</li>
+          <li>Made the drawing package and fabricated the frame by cutting, bending, jigging and welding. Body panels and the skid plate use quarter-turn fasteners for quick removal.</li>
+        </ul>
+      </div>
+      <figure class="panel">
+        <img src="assets/img/frame-cad.jpg" alt="SolidWorks model of the new frame in red overlaid on the previous frame in teal">
+        <figcaption>Fig. 3 The new frame (red) overlaid on the old frame (teal) in SolidWorks.</figcaption>
+      </figure>
+    </div>
+
+    <div class="gallery two-up">
+      <figure><img src="assets/img/frame-tube-drawing.jpg" alt="Isometric drawing of the frame with every tube numbered for cutting and bending"><figcaption>Fig. 4 Tube-numbered drawing used to cut and bend each member.</figcaption></figure>
+      <figure><img src="assets/img/frame-rollover-test.jpg" alt="The Baja car tipped onto its side during a rollover test in a field"><figcaption>Fig. 5 Side rollover loading simulated at a test drive.</figcaption></figure>
+    </div>
+
+    <p class="result"><strong>Result:</strong> The engine sits 2 in lower, and all 4WD parts fit under the seat. Side rollover and front impact loading were simulated at test drives with no sign of wear on the loaded members.</p>
+
+    <figure class="wide">
+      <img src="assets/img/frame-projected-views.jpg" alt="Engineering drawing of the frame showing top and side projected views with overall dimensions">
+      <figcaption>Fig. 6 Projected views from my frame drawing (Frame VR3).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ TORSEN ============ -->
+<section id="torsen" class="project">
+  <div class="wrap">
+    <div class="line entry"><span><b>Torsen Type 2 Front Differential</b> | MAE 3191 Machine Design</span><span>Washington, DC | Aug 2026 – Dec 2026</span></div>
+    <p class="role"><i>Bearings and Couplings Lead.</i> 4-person team; our customer was the GW Baja SAE drivetrain lead, and the goal was a limited-slip front differential for the Baja car.</p>
+
+    <div class="one">
+      <div>
+        <h3>The problem</h3>
+        <p>A Torsen differential uses gear friction to send more torque to the wheel with grip. Our team split the design into four packages. I owned the bearings and couplings package: the pinion bearings, the carrier bearings, and the sun-gear hub bushings and the thrust washers.</p>
+        <h3>What I did</h3>
+        <ul>
+          <li>Set up the pinion shaft free-body diagrams and solved the bearing reactions with 3D statics in two planes, including the gear mesh thrust.</li>
+          <li>Worked through 5 load cases and found the torque-limited landing case governs, at 780 lb·in (≈ 88 N·m) of pinion torque.</li>
+          <li>Selected a back-to-back pair of NSK HR30204J tapered roller bearings for the pinion and Timken 32009X bearings for the carrier. I checked L10 fatigue life and the static safety factor for each, and every bearing met the required life and the 1.5 safety factor target.</li>
+          <li>Built the project bill of materials with vendors, part numbers, quantities and costs for 19 components, and flagged pricing and part-number errors for correction.</li>
+          <li>Presented the ring and pinion gear analysis at the final design review.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="result"><strong>Result:</strong> Every bearing in my package met the required fatigue life and the 1.5 static safety factor target under the governing load case. I also delivered a complete bill of materials for the team's final design.</p>
+  </div>
+</section>
+
+<section id="skills" class="sec">
+  <h2>Skills</h2>
+  <p class="kv"><b>CAD &amp; Analysis:</b> SolidWorks (CSWA), AutoCAD, FEA, bearing life and static load checks, brake system sizing</p>
+  <p class="kv"><b>Fabrication:</b> Welding, tube cutting and bending, jigging, CNC machining, 3D printing</p>
+  <p class="kv"><b>Programming &amp; Data:</b> Python, MATLAB, JavaScript, Microsoft Excel</p>
+  <p class="kv"><b>Leadership:</b> Led two GW Baja SAE subteams of 10 people each; Undergraduate Learning Assistant for a 40-student Python course</p>
+</section>
+
+</main>
+<footer class="foot"><p>Figures are from my own design reviews, drawings and project reports.</p></footer>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+/* Resume-style layout: one column, plain sans-serif, black on white */
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:#e9e9e9;color:#111;font:15px/1.45 Arial,Helvetica,sans-serif}
+.page{max-width:860px;margin:24px auto;background:#fff;padding:44px 52px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+a{color:#111}
+a:hover{color:#444}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:inherit;margin:0;color:#111}
+.head{text-align:center;margin-bottom:6px}
+.head h1{font-size:28px;font-weight:700;letter-spacing:.5px}
+.contact{margin:4px 0 0;font-size:14px}
+.contact a{text-decoration:none}.contact a:hover{text-decoration:underline}
+.sec,.project{margin-top:18px}
+.sec h2,.sec-title{font-size:16px;font-weight:700;border-bottom:1px solid #111;padding-bottom:2px;margin:18px 0 8px}
+.project h2.ptitle{display:none}
+.wrap{max-width:none;margin:0;padding:0}
+.line{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.entry{margin-top:6px;font-size:15px}
+.role{margin:2px 0 8px;font-size:14px}
+.small{display:none}
+h3{font-size:14.5px;font-weight:700;margin:12px 0 4px}
+p{margin:4px 0}
+ul{margin:2px 0 6px;padding-left:20px}
+li{margin:2px 0}
+.two{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;align-items:start}
+.two h3:first-child{margin-top:4px}
+figure{margin:0}
+.panel{border:1px solid #ccc;padding:8px}
+.panel svg{width:100%;height:auto;display:block}
+figcaption{font-size:12.5px;color:#444;margin-top:5px;font-style:italic}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0 6px}
+.gallery img{border:1px solid #ccc;aspect-ratio:4/3;object-fit:contain;width:100%;background:#fff}
+.wide{margin-top:14px}
+.wide img{border:1px solid #ccc}
+.table-wrap{overflow-x:auto;margin:4px 0}
+table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:520px}
+th,td{text-align:left;padding:4px 8px;border:1px solid #bbb;vertical-align:top}
+th{background:#f2f2f2;font-weight:700}
+.result{margin:8px 0 0}
+.note{margin-top:6px;font-size:14px}
+.timeline{padding-left:20px}
+.kv{margin:3px 0}
+.foot{max-width:860px;margin:0 auto 24px;font-size:12.5px;color:#555;text-align:center}
+@media (max-width:700px){.page{margin:0;padding:22px 18px;box-shadow:none}.two,.gallery{grid-template-columns:1fr}.line{display:block}.line span{display:block}}
+@media print{body{background:#fff}.page{box-shadow:none;margin:0;padding:0}}
+.gallery.two-up{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:700px){.gallery.two-up{grid-template-columns:1fr}}
+.one h3:first-child{margin-top:4px}
